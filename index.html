@@ -7,7 +7,7 @@
     <meta name="description" content="Get expert advice on surviving the Toronto workplace from a Registered Nurse. Discover the 8-step burnout framework and the best local post-shift dining spots.">
     <meta name="author" content="JoAnne Andrea Gomez, RN, B.A. Psychology">
     <meta name="robots" content="index, follow">
-    <meta name="theme-color" content="#0F2233">
+    <meta name="theme-color" content="#EEF8F3">
     <link rel="canonical" href="https://torontorecoverystrategy.com/">
 
     <!-- Open Graph -->
@@ -148,26 +148,21 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
     <style>
-        /* ---------- Theme tokens: "Lake at dawn" ---------- */
+        /* ---------- Theme tokens: "Mint" light wellness palette ---------- */
         :root {
-            --navy: #0F2233;          /* deep Lake Ontario navy */
-            --navy-deep: #0A1824;
-            --stone: #EEF1F3;         /* cool silver stone surface */
+            --ink: #15362E; --muted: #4B6159;
+            --s1: #EEF8F3; --s2: #D7F0E4;
+            --btn: #FF8A5C; --btn-hover: #FF7643; --btn-ink: #15362E;
+            --link: #0E7353; --rule: #FF8A5C;
+            --sun: #FFB38F; --sky-back: #C4E8D6; --sky-front: #9FD3BC;
+        }
+        :root {
             --white: #FFFFFF;
-            --ink: #13202B;           /* primary text */
-            --muted: #4A5866;         /* muted text, AA on white and stone */
-            --muted-dark: #AFC0CE;    /* muted text on navy */
-            --coral: #E2553F;         /* sunrise accent, shapes and rules */
-            --coral-deep: #C2412D;    /* buttons and links on light (AA) */
-            --coral-light: #F28B78;   /* links on navy (AA) */
-            --line: #D5DCE2;
-            --line-dark: rgba(255, 255, 255, 0.14);
-
-            --display: 'Bricolage Grotesque', system-ui, sans-serif;
-            --sans: 'Inter Tight', system-ui, sans-serif;
+            --line: rgba(0, 0, 0, 0.1);
+            --font: 'Outfit', system-ui, sans-serif;
 
             /* Three body sizes only */
             --text-heading: clamp(1.75rem, 3.2vw, 2.5rem);
@@ -180,7 +175,7 @@
         *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
         html { scroll-behavior: smooth; }
         body {
-            font-family: var(--sans);
+            font-family: var(--font);
             font-size: var(--text-body);
             line-height: 1.65;
             color: var(--ink);
@@ -190,9 +185,9 @@
         }
         img, svg { display: block; max-width: 100%; }
         a { color: inherit; }
-        h1, h2, h3 { font-family: var(--display); font-weight: 700; letter-spacing: -0.025em; line-height: 1.1; }
+        h1, h2, h3 { font-weight: 700; letter-spacing: -0.025em; line-height: 1.12; }
         h2 { font-size: var(--text-heading); }
-        h3 { font-size: var(--text-body); font-family: var(--sans); letter-spacing: 0; line-height: 1.4; }
+        h3 { font-size: var(--text-body); letter-spacing: 0; line-height: 1.4; }
         section[id] { scroll-margin-top: 4.5rem; }
 
         .container { max-width: 1200px; margin: 0 auto; padding: 0 1.5rem; }
@@ -200,17 +195,17 @@
         /* ---------- Navigation ---------- */
         .site-nav {
             position: fixed; top: 0; left: 0; right: 0; z-index: 100;
-            color: var(--white);
+            color: var(--ink);
             background: transparent;
             border-bottom: 1px solid transparent;
-            transition: background-color 200ms var(--ease), color 200ms var(--ease), border-color 200ms var(--ease);
+            transition: background-color 200ms var(--ease), border-color 200ms var(--ease);
         }
-        .site-nav.scrolled { background: var(--white); color: var(--ink); border-bottom-color: var(--line); }
+        .site-nav.scrolled { background: var(--white); border-bottom-color: var(--line); }
         .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 4.5rem; }
-        .nav-brand { font-family: var(--display); font-weight: 800; font-size: 1.5rem; letter-spacing: -0.03em; text-decoration: none; white-space: nowrap; }
+        .nav-brand { font-weight: 800; font-size: 1.5rem; letter-spacing: -0.03em; text-decoration: none; white-space: nowrap; }
         .nav-links { display: flex; gap: 2rem; list-style: none; }
-        .nav-links a { font-size: var(--text-sm); font-weight: 600; text-decoration: none; padding: 0.25rem 0; border-bottom: 2px solid transparent; transition: border-color 160ms var(--ease); }
-        .nav-links a:hover, .nav-links a:focus-visible { border-bottom-color: var(--coral); }
+        .nav-links a { font-size: var(--text-sm); font-weight: 500; text-decoration: none; padding: 0.25rem 0; border-bottom: 2px solid transparent; transition: border-color 160ms var(--ease); }
+        .nav-links a:hover, .nav-links a:focus-visible { border-bottom-color: var(--rule); }
 
         .nav-toggle { display: none; background: none; border: none; cursor: pointer; padding: 0.5rem; flex-direction: column; gap: 5px; color: inherit; }
         .nav-toggle span { display: block; width: 24px; height: 2px; background: currentColor; transition: transform 200ms var(--ease), opacity 200ms var(--ease); }
@@ -223,14 +218,14 @@
             .nav-links {
                 position: absolute; top: 100%; left: 0; right: 0;
                 flex-direction: column; gap: 0;
-                background: var(--white); color: var(--ink);
+                background: var(--white);
                 border-bottom: 1px solid var(--line);
                 display: none;
             }
             .nav-links.open { display: flex; }
             .nav-links li { border-top: 1px solid var(--line); }
             .nav-links a { display: block; padding: 1rem 1.5rem; font-size: var(--text-body); border-bottom: none; }
-            .site-nav.menu-open { background: var(--white); color: var(--ink); border-bottom-color: var(--line); }
+            .site-nav.menu-open { background: var(--white); border-bottom-color: var(--line); }
         }
 
         /* ---------- Hero ---------- */
@@ -239,116 +234,104 @@
             min-height: 100dvh;
             display: flex; flex-direction: column; align-items: center;
             padding: clamp(7.5rem, 17vh, 10.5rem) 0 0;
-            background: linear-gradient(180deg, var(--navy-deep) 0%, var(--navy) 45%, #1D3A52 78%, #2B4A63 100%);
-            color: var(--white);
+            background: linear-gradient(180deg, var(--white) 0%, var(--s1) 55%, var(--s2) 100%);
             overflow: hidden;
             text-align: center;
         }
-        .hero-inner { position: relative; z-index: 2; max-width: 1180px; }
+        .hero-inner { position: relative; z-index: 2; max-width: 1180px; flex: none; }
         .hero h1 {
             font-size: clamp(2.75rem, 5.9vw, 5.75rem);
             font-weight: 800;
-            line-height: 0.98;
-            letter-spacing: -0.04em;
+            line-height: 1;
+            letter-spacing: -0.035em;
             margin: 0 auto 1.75rem;
             max-width: 18ch;
             text-wrap: balance;
         }
-        .hero-sub { font-size: var(--text-body); color: var(--muted-dark); max-width: 44ch; margin: 0 auto 2.25rem; }
+        .hero-sub { color: var(--muted); max-width: 44ch; margin: 0 auto 2.25rem; }
         .hero-art { position: relative; width: 100%; flex: 1 0 clamp(220px, 34vh, 340px); margin-top: clamp(4rem, 12vh, 7rem); z-index: 1; pointer-events: none; }
-        .hero-art svg { position: absolute; inset: 0; overflow: visible; }
-        .hero-art svg { width: 100%; height: 100%; }
-        .hero-inner { flex: none; }
+        .hero-art svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+        .sun-glow-stop { stop-color: var(--sun); }
+        .sun { fill: var(--sun); }
+        .sky-back { fill: var(--sky-back); }
+        .sky-front, .lake { fill: var(--sky-front); }
+        .ripples { stroke: var(--white); }
 
         /* ---------- Buttons and links ---------- */
         .btn {
             display: inline-block;
-            font-family: var(--sans); font-size: var(--text-body); font-weight: 600;
-            background: var(--coral-deep); color: var(--white);
+            font-family: var(--font); font-size: var(--text-body); font-weight: 600;
+            background: var(--btn); color: var(--btn-ink);
             padding: 0.95rem 2rem; border-radius: 999px; border: none; cursor: pointer;
             text-decoration: none;
             transition: transform 180ms var(--ease), background-color 180ms var(--ease);
         }
-        .btn:hover { transform: translateY(-2px); background: #A93625; }
-        .btn:focus-visible { outline: 3px solid var(--coral-light); outline-offset: 3px; }
-        .btn-navy { background: var(--navy); }
-        .btn-navy:hover { background: var(--navy-deep); }
+        .btn:hover { transform: translateY(-2px); background: var(--btn-hover); }
+        .btn:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; }
 
-        .prose a, .text-link { color: var(--coral-deep); font-weight: 600; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; transition: color 160ms var(--ease); }
+        .prose a, .text-link { color: var(--link); font-weight: 600; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; transition: color 160ms var(--ease); }
         .prose a:hover, .text-link:hover { color: var(--ink); }
-        .on-navy .prose a, .on-navy .text-link { color: var(--coral-light); }
-        .on-navy .prose a:hover, .on-navy .text-link:hover { color: var(--white); }
 
         /* ---------- Section surfaces ---------- */
         .block { padding: clamp(5rem, 10vw, 8rem) 0; }
-        .on-stone { background: var(--stone); }
-        .on-navy { background: var(--navy); color: var(--white); }
-        .on-coral { background: var(--coral-deep); color: var(--white); }
+        .on-tint { background: var(--s1); }
+        .on-band { background: var(--s2); }
 
         /* ---------- About JoAnne ---------- */
         .about-grid { display: grid; grid-template-columns: 260px 1fr; gap: clamp(2rem, 5vw, 4.5rem); align-items: center; }
-        .about-img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 50%; box-shadow: 0 0 0 10px var(--stone), 0 0 0 12px var(--coral); }
+        .about-img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 50%; box-shadow: 0 0 0 10px var(--s1), 0 0 0 12px var(--rule); }
         .about-text h2 { margin-bottom: 0.5rem; }
-        .about-role { font-weight: 600; color: var(--coral-deep); margin-bottom: 1.25rem; }
+        .about-role { font-weight: 600; color: var(--link); margin-bottom: 1.25rem; }
         .about-text p { color: var(--muted); max-width: 65ch; }
 
         /* ---------- Book band ---------- */
         .book-band { text-align: center; }
         .book-band h2 { max-width: 22ch; margin: 0 auto 1.5rem; text-wrap: balance; }
-        .book-band p { max-width: 60ch; margin: 0 auto 2.5rem; }
+        .book-band p { max-width: 60ch; margin: 0 auto 2.5rem; color: var(--muted); }
 
         /* ---------- Q&A editorial sections ---------- */
         .editorial-grid { display: grid; grid-template-columns: 1fr 1.5fr; gap: clamp(2.5rem, 6vw, 6rem); align-items: start; }
         .editorial-grid > * { min-width: 0; }
         .header-col { position: sticky; top: 6.5rem; }
         .header-col h2 { text-wrap: balance; }
-        .header-col h2::after { content: ""; display: block; width: 3.5rem; height: 4px; background: var(--coral); margin-top: 1.75rem; border-radius: 2px; }
+        .header-col h2::after { content: ""; display: block; width: 3.5rem; height: 4px; background: var(--rule); margin-top: 1.75rem; border-radius: 2px; }
 
         .prose .answer {
             font-weight: 500; color: var(--ink); max-width: none;
-            background: var(--stone);
-            border-left: 4px solid var(--coral);
+            background: var(--s1);
+            border-left: 4px solid var(--rule);
             padding: 1.75rem 2rem;
             margin-bottom: 2.5rem;
-            border-radius: 0 6px 6px 0;
+            border-radius: 0 12px 12px 0;
         }
-        .on-stone .prose .answer { background: var(--white); }
-        .on-navy .prose .answer { background: rgba(255, 255, 255, 0.06); color: var(--white); }
+        .on-tint .prose .answer { background: var(--white); }
 
         .prose p { margin-bottom: 1.5rem; color: var(--muted); max-width: 65ch; }
-        .on-navy .prose p { color: var(--muted-dark); }
         .prose h3 { margin: 3rem 0 1.25rem; }
-        .on-navy .prose h3 { color: var(--white); }
         .areas { font-size: var(--text-sm); color: var(--muted); border-top: 1px solid var(--line); padding-top: 1.5rem; margin-top: 2rem; max-width: 65ch; }
 
         /* ---------- Dining table ---------- */
-        .table-wrap { overflow-x: auto; margin: 0 0 2.5rem; }
+        .table-wrap { overflow-x: auto; margin: 0 0 2.5rem; background: var(--white); border-radius: 12px; padding: 0.5rem 1.25rem; }
         .data-table { width: 100%; border-collapse: collapse; font-size: var(--text-sm); font-variant-numeric: tabular-nums; min-width: 560px; }
-        .data-table th { text-align: left; font-weight: 700; padding: 0.85rem 1rem 0.85rem 0; color: var(--white); border-bottom: 2px solid var(--coral); }
-        .data-table td { padding: 1rem 1rem 1rem 0; border-bottom: 1px solid var(--line-dark); color: var(--muted-dark); vertical-align: top; }
-        .data-table td:first-child { color: var(--white); font-weight: 600; }
+        .data-table th { text-align: left; font-weight: 700; padding: 0.85rem 1rem 0.85rem 0; border-bottom: 2px solid var(--rule); }
+        .data-table td { padding: 1rem 1rem 1rem 0; border-bottom: 1px solid var(--line); color: var(--muted); vertical-align: top; }
+        .data-table tr:last-child td { border-bottom: none; }
+        .data-table td:first-child { color: var(--ink); font-weight: 600; }
 
         /* ---------- Hub and Medium lists ---------- */
         .section-head { max-width: 40rem; margin-bottom: 3rem; }
         .section-head p { color: var(--muted); margin-top: 1rem; }
-        .on-navy .section-head p { color: var(--muted-dark); }
 
-        .hub-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 3rem; border-top: 1px solid var(--line); }
-        .hub-item { display: block; padding: 2.25rem 0; border-bottom: 1px solid var(--line); text-decoration: none; }
-        .hub-item h3 { font-family: var(--display); font-size: var(--text-heading); letter-spacing: -0.025em; margin-bottom: 0.6rem; transition: color 160ms var(--ease); }
-        .hub-item p { color: var(--muted); max-width: 46ch; margin-bottom: 1rem; }
-        .hub-item .go { font-size: var(--text-sm); font-weight: 700; color: var(--coral-deep); }
-        .hub-item .go span { display: inline-block; transition: transform 180ms var(--ease); }
-        .hub-item:hover h3 { color: var(--coral-deep); }
+        .hub-grid, .post-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 3rem; border-top: 1px solid var(--line); }
+        .hub-item, .post { display: block; padding: 2.25rem 0; border-bottom: 1px solid var(--line); text-decoration: none; }
+        .hub-item h3 { font-size: var(--text-heading); letter-spacing: -0.025em; margin-bottom: 0.6rem; transition: color 160ms var(--ease); }
+        .post h3 { margin-bottom: 0.5rem; transition: color 160ms var(--ease); }
+        .hub-item p, .post p { color: var(--muted); max-width: 52ch; margin-bottom: 1rem; }
+        .go { font-size: var(--text-sm); font-weight: 600; color: var(--link); }
+        .go span { display: inline-block; transition: transform 180ms var(--ease); }
+        .hub-item:hover h3, .post:hover h3 { color: var(--link); }
         .hub-item:hover .go span { transform: translateX(4px); }
-
-        .post-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 3rem; border-top: 1px solid var(--line-dark); }
-        .post { display: block; padding: 2rem 0; border-bottom: 1px solid var(--line-dark); text-decoration: none; }
-        .post h3 { color: var(--white); margin-bottom: 0.5rem; transition: color 160ms var(--ease); }
-        .post p { color: var(--muted-dark); margin-bottom: 1rem; }
-        .post .go { font-size: var(--text-sm); font-weight: 700; color: var(--coral-light); }
-        .post:hover h3 { color: var(--coral-light); }
-        .post-fallback { color: var(--muted-dark); padding-top: 2rem; }
+        .post-fallback { color: var(--muted); padding-top: 2rem; }
 
         /* ---------- Connect ---------- */
         .connect { text-align: center; }
@@ -358,40 +341,41 @@
         /* ---------- Contact ---------- */
         .form-grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: clamp(2.5rem, 6vw, 6rem); align-items: start; }
         .contact-intro h2 { margin-bottom: 1.25rem; }
-        .contact-intro p { color: var(--muted-dark); max-width: 44ch; }
+        .contact-intro p { color: var(--muted); max-width: 44ch; }
         .location { display: flex; gap: 0.85rem; align-items: center; margin-top: 2.5rem; font-weight: 600; }
-        .location svg { width: 22px; height: 22px; color: var(--coral-light); flex: none; }
-        .contact-form { background: rgba(255, 255, 255, 0.05); padding: clamp(1.75rem, 4vw, 3rem); border-radius: 10px; }
+        .location svg { width: 22px; height: 22px; color: var(--link); flex: none; }
+        .contact-form { background: var(--white); padding: clamp(1.75rem, 4vw, 3rem); border-radius: 16px; }
         .input-group { margin-bottom: 1.75rem; }
-        .input-label { display: block; font-size: var(--text-sm); font-weight: 600; margin-bottom: 0.4rem; color: var(--muted-dark); }
+        .input-label { display: block; font-size: var(--text-sm); font-weight: 600; margin-bottom: 0.4rem; color: var(--muted); }
         .input-control {
-            width: 100%; padding: 0.7rem 0; background: transparent; color: var(--white);
-            border: none; border-bottom: 2px solid rgba(255, 255, 255, 0.25);
+            width: 100%; padding: 0.7rem 0; background: transparent; color: var(--ink);
+            border: none; border-bottom: 2px solid var(--line);
             font-family: inherit; font-size: var(--text-body); outline: none;
             transition: border-color 200ms var(--ease);
         }
-        .input-control:focus { border-bottom-color: var(--coral-light); }
-        select.input-control { background: var(--navy); }
+        .input-control:focus { border-bottom-color: var(--link); }
+        select.input-control { background: var(--white); }
         textarea.input-control { min-height: 110px; resize: none; }
-        .char-count { text-align: right; font-size: var(--text-sm); color: var(--muted-dark); margin-top: 0.4rem; font-variant-numeric: tabular-nums; }
+        .char-count { text-align: right; font-size: var(--text-sm); color: var(--muted); margin-top: 0.4rem; font-variant-numeric: tabular-nums; }
         .contact-form .btn { width: 100%; margin-top: 0.5rem; }
         .form-result { display: none; margin-top: 1.5rem; text-align: center; font-weight: 600; }
 
         /* ---------- Footer ---------- */
-        .footer { background: var(--navy-deep); color: var(--white); padding: 3rem 0; }
+        .footer { background: var(--white); border-top: 1px solid var(--line); padding: 3rem 0; }
         .footer-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1.5rem; }
         .footer-name { font-weight: 700; }
-        .footer small { display: block; font-size: var(--text-sm); color: var(--muted-dark); margin-top: 0.25rem; }
+        .footer small { display: block; font-size: var(--text-sm); color: var(--muted); margin-top: 0.25rem; }
         .footer-links { display: flex; gap: 1.75rem; font-size: var(--text-sm); font-weight: 600; }
         .footer-links a { text-decoration: none; border-bottom: 2px solid transparent; transition: border-color 160ms var(--ease); }
-        .footer-links a:hover { border-bottom-color: var(--coral); }
+        .footer-links a:hover { border-bottom-color: var(--rule); }
 
         /* ---------- Back to top ---------- */
         .back-to-top {
             position: fixed; bottom: 1.5rem; right: 1.5rem; z-index: 99;
             width: 3rem; height: 3rem; border-radius: 50%; border: none; cursor: pointer;
-            background: var(--coral-deep); color: var(--white);
+            background: var(--btn); color: var(--btn-ink);
             display: flex; align-items: center; justify-content: center;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
             opacity: 0; pointer-events: none;
             transition: opacity 200ms var(--ease), transform 200ms var(--ease);
         }
@@ -450,7 +434,7 @@
         <div class="container hero-inner">
             <h1>Navigating the Messy Workplace: A Toronto Professional's Strategy</h1>
             <p class="hero-sub">A Registered Nurse's burnout framework for Toronto professionals, built on 27 years of ICU experience.</p>
-            <a href="#burnout" class="btn">Read the strategy</a>
+            <a href="https://prorninc.com/" target="_blank" rel="noopener" class="btn">Read how to keep nurses from quitting and retiring</a>
         </div>
 
         <!-- Toronto skyline at dawn over Lake Ontario -->
@@ -458,20 +442,20 @@
             <svg viewBox="0 0 1440 460" preserveAspectRatio="xMidYMax slice">
                 <defs>
                     <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
-                        <stop offset="0%" stop-color="#E2553F" stop-opacity="0.55"/>
-                        <stop offset="60%" stop-color="#E2553F" stop-opacity="0.12"/>
-                        <stop offset="100%" stop-color="#E2553F" stop-opacity="0"/>
+                        <stop offset="0%" class="sun-glow-stop" stop-opacity="0.7"/>
+                        <stop offset="60%" class="sun-glow-stop" stop-opacity="0.18"/>
+                        <stop offset="100%" class="sun-glow-stop" stop-opacity="0"/>
                     </radialGradient>
                 </defs>
                 <circle cx="1040" cy="330" r="300" fill="url(#sunGlow)"/>
-                <circle cx="1040" cy="330" r="96" fill="#E2553F"/>
+                <circle cx="1040" cy="330" r="96" class="sun"/>
                 <!-- back skyline -->
-                <path fill="#2A4760" d="M0,360 L0,300 L60,300 L60,270 L120,270 L120,310 L170,310 L170,250 L230,250 L230,290 L300,290 L300,230 L350,230 L350,280 L420,280 L420,240 L470,240 L470,300 L700,300 L700,220 L760,220 L760,260 L820,260 L820,200 L880,200 L880,250 L940,250 L940,270 L1180,270 L1180,230 L1240,230 L1240,280 L1300,280 L1300,250 L1360,250 L1360,290 L1440,290 L1440,360 Z"/>
+                <path class="sky-back" d="M0,360 L0,300 L60,300 L60,270 L120,270 L120,310 L170,310 L170,250 L230,250 L230,290 L300,290 L300,230 L350,230 L350,280 L420,280 L420,240 L470,240 L470,300 L700,300 L700,220 L760,220 L760,260 L820,260 L820,200 L880,200 L880,250 L940,250 L940,270 L1180,270 L1180,230 L1240,230 L1240,280 L1300,280 L1300,250 L1360,250 L1360,290 L1440,290 L1440,360 Z"/>
                 <!-- front skyline with CN Tower and dome -->
-                <path fill="#0A1824" d="M0,380 L0,330 L40,330 L40,300 L90,300 L90,340 L150,340 L150,290 L190,290 L190,320 L250,320 L250,270 L290,270 L290,330 L360,330 L360,300 L400,300 L400,340 L456,340 L461,190 L450,186 L450,172 L462,165 L466,60 L470,30 L474,60 L478,165 L490,172 L490,186 L479,190 L484,340 L560,340 Q615,300 670,340 L680,340 L680,260 L720,260 L720,240 L760,240 L760,320 L800,320 L800,280 L850,280 L850,230 L880,230 L880,210 L910,210 L910,300 L960,300 L960,250 L1000,250 L1000,320 L1060,320 L1060,280 L1110,280 L1110,330 L1160,330 L1160,260 L1200,260 L1200,310 L1260,310 L1260,290 L1320,290 L1320,330 L1380,330 L1380,310 L1440,310 L1440,380 Z"/>
+                <path class="sky-front" d="M0,380 L0,330 L40,330 L40,300 L90,300 L90,340 L150,340 L150,290 L190,290 L190,320 L250,320 L250,270 L290,270 L290,330 L360,330 L360,300 L400,300 L400,340 L456,340 L461,190 L450,186 L450,172 L462,165 L466,60 L470,30 L474,60 L478,165 L490,172 L490,186 L479,190 L484,340 L560,340 Q615,300 670,340 L680,340 L680,260 L720,260 L720,240 L760,240 L760,320 L800,320 L800,280 L850,280 L850,230 L880,230 L880,210 L910,210 L910,300 L960,300 L960,250 L1000,250 L1000,320 L1060,320 L1060,280 L1110,280 L1110,330 L1160,330 L1160,260 L1200,260 L1200,310 L1260,310 L1260,290 L1320,290 L1320,330 L1380,330 L1380,310 L1440,310 L1440,380 Z"/>
                 <!-- lake -->
-                <rect x="0" y="378" width="1440" height="82" fill="#0A1824"/>
-                <g stroke="#E2553F" stroke-linecap="round" stroke-width="3">
+                <rect x="0" y="378" width="1440" height="82" class="lake"/>
+                <g class="ripples" stroke-linecap="round" stroke-width="3">
                     <line x1="960" y1="398" x2="1120" y2="398" opacity="0.7"/>
                     <line x1="985" y1="414" x2="1095" y2="414" opacity="0.45"/>
                     <line x1="1010" y1="430" x2="1070" y2="430" opacity="0.25"/>
@@ -491,11 +475,11 @@
         </div>
     </section>
 
-    <section class="block on-coral book-band">
+    <section class="block on-band book-band">
         <div class="container reveal">
             <h2>Burnout to Balance: Your Guide to Thriving in a Messy Workplace</h2>
             <p>A structured recovery method from job burnout built on ICU-level precision. Instead of generic self-help advice, it uses the same clinical information that keeps patients alive, applied to the demands of working as an employee in Toronto.</p>
-            <a href="https://burnouttobalanceguide.com/" target="_blank" rel="noopener" class="btn btn-navy">Learn more about the book</a>
+            <a href="https://burnouttobalanceguide.com/" target="_blank" rel="noopener" class="btn">Learn more about the book</a>
         </div>
     </section>
 
@@ -515,7 +499,7 @@
         </section>
 
         <!-- DINING -->
-        <section id="dining" class="block on-navy">
+        <section id="dining" class="block on-tint">
             <div class="container editorial-grid">
                 <div class="header-col">
                     <h2>Where Are the Best Restaurants for Toronto Healthcare Workers After a Shift?</h2>
@@ -545,7 +529,7 @@
         </section>
 
         <!-- THRIVING -->
-        <section id="framework" class="block on-stone">
+        <section id="framework" class="block">
             <div class="container editorial-grid">
                 <div class="header-col">
                     <h2>What Does Thriving in a Messy Workplace Look Like in Toronto?</h2>
@@ -558,7 +542,7 @@
         </section>
 
         <!-- ADVOCACY -->
-        <section id="advocacy" class="block">
+        <section id="advocacy" class="block on-tint">
             <div class="container editorial-grid">
                 <div class="header-col">
                     <h2>How Does Toronto Nursing Career Advocacy Support Financial District Workplace Wellness?</h2>
@@ -573,7 +557,7 @@
     </main>
 
     <!-- HUB -->
-    <section id="hub" class="block on-stone">
+    <section id="hub" class="block">
         <div class="container reveal">
             <div class="section-head">
                 <h2>Your Recovery Hub: Explore the Network</h2>
@@ -604,7 +588,7 @@
     </section>
 
     <!-- MEDIUM -->
-    <section class="block on-navy">
+    <section class="block on-tint">
         <div class="container reveal">
             <div class="section-head">
                 <h2>From my Medium Blog</h2>
@@ -626,7 +610,7 @@
     </section>
 
     <!-- CONTACT -->
-    <section id="contact" class="block on-navy">
+    <section id="contact" class="block on-band">
         <div class="container form-grid reveal">
             <div class="contact-intro">
                 <h2>Contact ProRN Inc.</h2>
@@ -763,13 +747,13 @@
                 body: JSON.stringify(Object.fromEntries(new FormData(form)))
             }).then(r => {
                 if (r.status === 200) {
-                    res.textContent = 'Message sent. I will respond within 48 hours.'; res.style.color = 'var(--coral-light)'; form.reset();
+                    res.textContent = 'Message sent. I will respond within 48 hours.'; res.style.color = 'var(--link)'; form.reset();
                     count.textContent = '0 / 170';
                 } else {
-                    res.textContent = 'Submission error. Please try again.'; res.style.color = '#FFB4A6';
+                    res.textContent = 'Submission error. Please try again.'; res.style.color = '#B3261E';
                 }
             }).catch(() => {
-                res.textContent = 'Network error. Check connection.'; res.style.color = '#FFB4A6';
+                res.textContent = 'Network error. Check connection.'; res.style.color = '#B3261E';
             });
         });
     });
