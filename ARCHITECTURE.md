@@ -20,7 +20,7 @@ The whole site is one page: `index.html`. There is no build step and no framewor
    - copyright year filled in from today's date
    - on phones and tablets the header with the hamburger menu slides away while you scroll down the page and comes back when you scroll up
    - menu turns white once you scroll, plus the mobile menu toggle
-   - the headline animation is CSS only: each word rises in, then a peach highlight sweeps under "Burnout" (turned off for people who set reduced motion)
+   - the headline animation is CSS only: each word rises in one by one (turned off for people who set reduced motion)
    - fade-in on scroll (content stays visible if JavaScript is off or reduced motion is on)
    - the 170-character counter on the message box
    - the two latest Medium posts, pulled from the rss2json service
