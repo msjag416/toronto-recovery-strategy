@@ -215,9 +215,6 @@
         .nav-toggle.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
 
         @media (max-width: 960px) {
-            /* Phones and tablets: the header and hamburger sit at the top of the page and scroll away with it */
-            .site-nav { position: absolute; }
-            .site-nav.scrolled { background: transparent; border-bottom-color: transparent; }
             .nav-toggle { display: flex; }
             .nav-links {
                 position: absolute; top: 100%; left: 0; right: 0;
@@ -695,6 +692,15 @@
             navToggle.setAttribute('aria-expanded', isOpen);
         });
         navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
+        // Close the open menu if the visitor scrolls away or taps outside it without picking a link
+        let openedAt = 0;
+        navToggle.addEventListener('click', () => { openedAt = window.scrollY; });
+        window.addEventListener('scroll', () => {
+            if (navLinks.classList.contains('open') && Math.abs(window.scrollY - openedAt) > 30) closeMenu();
+        }, { passive: true });
+        document.addEventListener('click', (e) => {
+            if (navLinks.classList.contains('open') && !nav.contains(e.target)) closeMenu();
+        });
 
         // Scroll reveal
         if ('IntersectionObserver' in window) {

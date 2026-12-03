@@ -18,7 +18,7 @@ The whole site is one page: `index.html`. There is no build step and no framewor
 4. **Page sections**: menu, hero with the Toronto skyline image (`toronto-skyline.png`, mint on a transparent background) and a peach sun rising just right of the CN Tower, and a button to prorninc.com, About JoAnne, the mint book band, four Q&A sections (Burnout, Dining, Framework, Advocacy), Recovery Hub links, Medium posts, Connect, Contact form, footer.
 5. **Scripts** at the bottom:
    - copyright year filled in from today's date
-   - on phones and tablets the header with the hamburger menu sits at the top of the page and scrolls away with it (CSS only); the back-to-top circle brings you back to it
+   - the open hamburger menu closes by itself if the visitor scrolls or taps outside it without picking a link
    - menu turns white once you scroll, plus the mobile menu toggle
    - the headline animation is CSS only: each word rises in one by one (turned off for people who set reduced motion)
    - fade-in on scroll (content stays visible if JavaScript is off or reduced motion is on)
