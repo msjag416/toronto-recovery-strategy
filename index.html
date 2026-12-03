@@ -676,9 +676,14 @@
         // Header: white surface once the page scrolls past the top
         const nav = document.getElementById('siteNav');
         const btt = document.getElementById('backToTop');
+        let lastY = window.scrollY;
         const onScroll = () => {
-            nav.classList.toggle('scrolled', window.scrollY > 40);
-            btt.classList.toggle('show', window.scrollY > 600);
+            const y = window.scrollY;
+            nav.classList.toggle('scrolled', y > 40);
+            // Back-to-top circle: show while scrolling down past 600px, hide when scrolling back up
+            if (y <= 600 || y < lastY - 2) btt.classList.remove('show');
+            else if (y > lastY + 2) btt.classList.add('show');
+            lastY = y;
         };
         window.addEventListener('scroll', onScroll, { passive: true });
         onScroll();
