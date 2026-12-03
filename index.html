@@ -201,8 +201,7 @@
             transition: background-color 200ms var(--ease), border-color 200ms var(--ease);
         }
         .site-nav.scrolled { background: var(--white); border-bottom-color: var(--line); }
-        .site-nav { transition: background-color 200ms var(--ease), border-color 200ms var(--ease), transform 240ms var(--ease); }
-        .site-nav.nav-hidden { transform: translateY(-100%); }
+
         .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 5rem; }
         .nav-brand { font-weight: 800; font-size: 1.75rem; letter-spacing: -0.03em; text-decoration: none; white-space: nowrap; }
         .nav-links { display: flex; gap: 2.25rem; list-style: none; }
@@ -216,6 +215,9 @@
         .nav-toggle.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
 
         @media (max-width: 960px) {
+            /* Phones and tablets: the header and hamburger sit at the top of the page and scroll away with it */
+            .site-nav { position: absolute; }
+            .site-nav.scrolled { background: transparent; border-bottom-color: transparent; }
             .nav-toggle { display: flex; }
             .nav-links {
                 position: absolute; top: 100%; left: 0; right: 0;
@@ -670,20 +672,10 @@
         const navToggle = document.getElementById('navToggle');
         const navLinks = document.getElementById('navLinks');
         const btt = document.getElementById('backToTop');
-        let lastY = window.scrollY;
-        const mobile = window.matchMedia('(max-width: 960px)');
         const onScroll = () => {
             const y = window.scrollY;
             nav.classList.toggle('scrolled', y > 40);
             btt.classList.toggle('show', y > 600);
-            // Phones and tablets: hide the header and hamburger while reading down the page, bring it back on the way up
-            if (mobile.matches && !navLinks.classList.contains('open')) {
-                if (y > 120 && y > lastY + 4) nav.classList.add('nav-hidden');
-                else if (y < lastY - 4 || y <= 120) nav.classList.remove('nav-hidden');
-            } else {
-                nav.classList.remove('nav-hidden');
-            }
-            lastY = y;
         };
         window.addEventListener('scroll', onScroll, { passive: true });
         onScroll();
