@@ -17,7 +17,7 @@ The whole site is one page: `index.html`. There is no build step and no framewor
 4. **Page sections**: menu, hero with the Toronto skyline drawing (inline SVG, coloured from the theme tokens) and a button to prorninc.com, About JoAnne, the mint book band, four Q&A sections (Burnout, Dining, Framework, Advocacy), Recovery Hub links, Medium posts, Connect, Contact form, footer.
 5. **Scripts** at the bottom:
    - copyright year filled in from today's date
-   - back-to-top circle shows while scrolling down and hides when scrolling back up
+   - on phones and tablets the header with the hamburger menu slides away while you scroll down the page and comes back when you scroll up
    - menu turns white once you scroll, plus the mobile menu toggle
    - fade-in on scroll (content stays visible if JavaScript is off or reduced motion is on)
    - the 170-character counter on the message box
