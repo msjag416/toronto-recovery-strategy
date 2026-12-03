@@ -15,7 +15,7 @@ The whole site is one page: `index.html`. There is no build step and no framewor
 1. **Head**: title, description, Open Graph and Twitter tags, and one JSON-LD block (Person, ProRN Inc., Book, WebPage, Article, Breadcrumb, FAQ). The FAQ answers in the JSON-LD must match the visible answer panels word for word, so change both together.
 2. **Fonts**: Google Fonts, one family only: Outfit, used for headings and text.
 3. **CSS theme tokens** (`:root`): the "Mint" palette (white, two soft mint tints, deep green text, peach buttons and accents) and three body text sizes (`--text-heading`, `--text-body`, `--text-sm`). The hero headline and the menu brand name have their own larger sizes.
-4. **Page sections**: menu, hero with the Toronto skyline image (`toronto-skyline.png`, mint on a transparent background) and a peach sun glow behind it, and a button to prorninc.com, About JoAnne, the mint book band, four Q&A sections (Burnout, Dining, Framework, Advocacy), Recovery Hub links, Medium posts, Connect, Contact form, footer.
+4. **Page sections**: menu, hero with the Toronto skyline image (`toronto-skyline.png`, mint on a transparent background) and a peach sun rising just right of the CN Tower, and a button to prorninc.com, About JoAnne, the mint book band, four Q&A sections (Burnout, Dining, Framework, Advocacy), Recovery Hub links, Medium posts, Connect, Contact form, footer.
 5. **Scripts** at the bottom:
    - copyright year filled in from today's date
    - on phones and tablets the header with the hamburger menu slides away while you scroll down the page and comes back when you scroll up
