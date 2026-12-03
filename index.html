@@ -250,6 +250,21 @@
             max-width: 18ch;
             text-wrap: balance;
         }
+        /* Headline animation: words rise in one by one, then a peach highlight sweeps under "Burnout" */
+        .hero h1 .w { display: inline-block; animation: word-up 700ms var(--ease) both; }
+        .hero h1 .w:nth-child(2) { animation-delay: 80ms; }
+        .hero h1 .w:nth-child(3) { animation-delay: 160ms; }
+        .hero h1 .w:nth-child(4) { animation-delay: 240ms; }
+        .hero h1 .w:nth-child(5) { animation-delay: 320ms; }
+        .hero h1 .w:nth-child(6) { animation-delay: 400ms; }
+        .hero h1 .w:nth-child(7) { animation-delay: 480ms; }
+        .hero h1 .hl {
+            padding: 0 0.06em;
+            background: linear-gradient(transparent 60%, rgba(255, 138, 92, 0.5) 60%, rgba(255, 138, 92, 0.5) 90%, transparent 90%) no-repeat 0 0 / 0% 100%;
+            animation: word-up 700ms var(--ease) 320ms both, highlight 650ms var(--ease) 1000ms forwards;
+        }
+        @keyframes word-up { from { opacity: 0; transform: translateY(0.45em); } to { opacity: 1; transform: none; } }
+        @keyframes highlight { to { background-size: 100% 100%; } }
         .hero-sub { font-size: clamp(1.25rem, 1.8vw, 1.5rem); line-height: 1.5; color: var(--muted); max-width: 42ch; margin: 0 auto 2.25rem; }
         .hero-art { position: relative; width: 100%; flex: 1 0 auto; display: flex; align-items: flex-end; margin-top: clamp(3rem, 8vh, 5rem); z-index: 1; pointer-events: none; }
         .hero-art img { position: relative; z-index: 1; display: block; width: 100%; height: clamp(230px, 22vw, 420px); object-fit: cover; object-position: 29% 100%; }
@@ -435,7 +450,7 @@
 
     <header class="hero">
         <div class="container hero-inner">
-            <h1>How to Escape Workplace Burnout in Toronto</h1>
+            <h1><span class="w">How</span> <span class="w">to</span> <span class="w">Escape</span> <span class="w">Workplace</span> <span class="w hl">Burnout</span> <span class="w">in</span> <span class="w">Toronto</span></h1>
             <p class="hero-sub">An ICU nurse's burnout recovery method for Toronto workers, based on 27+ years in ICU and post-op recovery.</p>
             <a href="https://prorninc.com/" target="_blank" rel="noopener" class="btn">Read how to keep nurses from quitting and retiring</a>
         </div>
