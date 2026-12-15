@@ -30,3 +30,4 @@ The whole site is one page: `index.html`. There is no build step and no framewor
 - Keep it to one file and simple changes.
 - Page wording counts as AI-written: keep it in JoAnne's voice, with no banned words, no em dashes and no idioms.
 - Every page must keep the footer with the dynamic copyright year.
+- December 15, 2026: JoAnne's photo replaced with her black-blazer portrait on a white background (square crop). joanne-gomez-rn-toronto.jpg remade from it.
